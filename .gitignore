@@ -1,0 +1,33 @@
+# Installers and virtual disks stay outside this repo.
+*.iso
+*.vhdx
+*.vhd
+*.avhdx
+*.vmdk
+*.vdi
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+*.vmx
+*.exe
+*.msi
+*.msix
+
+# Credentials
+*password*
+*secret*
+*credential*
+unattend.xml
+autounattend.xml
+*.pfx
+*.pem
+*.key
+*.kdbx
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.log
